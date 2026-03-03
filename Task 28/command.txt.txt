@@ -1,0 +1,6 @@
+ssh -i mikey.pem ubuntu@3.218.241.177(public ip)
+nano newkey.pem(paste the key)
+ls
+ls -l
+chmod 400 newkey.pem
+ssh -i newkey.pem ubuntu@10.0.2.220(private ip)
